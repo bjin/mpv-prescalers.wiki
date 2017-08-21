@@ -1,10 +1,10 @@
 
 ## Original
 
-    hires
+    hires.png
 ![hires](pics/hires.png)
 
-    lowres
+    lowres.png
 ![lowres](pics/lowres.png)
 
 ## Prescalers
