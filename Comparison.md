@@ -1,4 +1,10 @@
 
+## Disclaimer
+
+Pictures in this page are copyrighted material. The wiki page creator believes
+that use of them for research purpose could be considered as fair use. The
+original copyright holder have all rights reserved.
+
 ## Original
 
     hires.png
