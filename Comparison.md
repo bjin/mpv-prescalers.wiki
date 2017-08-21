@@ -35,9 +35,6 @@ original copyright holder have all rights reserved.
     --scale=nearest
 ![nearest](pics/nearest.png)
 
-    --scale=bilinear
-![bilinear](pics/bilinear.png)
-
     --scale=spline36
 ![spline36](pics/spline36.png)
 
