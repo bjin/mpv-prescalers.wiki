@@ -8,27 +8,36 @@ original copyright holder have all rights reserved.
 ## Original
 
     hires.png
-![hires](pics/hires.png)
+![](pics/hires.png)
 
     lowres.png
-![lowres](pics/lowres.png)
+![](pics/lowres.png)
 
 ## Prescalers
 
     --opengl-shader superxbr-rgb.hook
-![superxbr](pics/superxbr.png)
+![](pics/superxbr.png)
 
     --opengl-shader nnedi3-nns32-win8x4-yuv.hook --vf-add format=fmt=yuv444p16
-![nnedi3-nns32-win8x4](pics/nnedi3-nns32-win8x4.png)
+![](pics/nnedi3-nns32-win8x4.png)
 
     --opengl-shader ravu-r2-rgb.hook
-![ravu-r2](pics/ravu-r2.png)
+![](pics/ravu-r2.png)
 
     --opengl-shader ravu-r3-rgb.hook
-![ravu-r3](pics/ravu-r3.png)
+![](pics/ravu-r3.png)
 
     --opengl-shader ravu-r4-rgb.hook
-![ravu-r4](pics/ravu-r4.png)
+![](pics/ravu-r4.png)
+
+    --opengl-shader ravu-r3-rgb-smoothtest1.hook
+![](pics/ravu-r3-smoothtest1.png)
+
+    --opengl-shader ravu-r3-rgb-smoothtest2.hook
+![](pics/ravu-r3-smoothtest2.png)
+
+    --opengl-shader ravu-lite-r3.hook
+![](pics/ravu-lite-r3.png)
 
 ## Scalers
 
