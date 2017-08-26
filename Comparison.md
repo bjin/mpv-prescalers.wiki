@@ -36,7 +36,7 @@ original copyright holder have all rights reserved.
     --opengl-shader ravu-r3-rgb-smoothtest2.hook
 ![](pics/ravu-r3-smoothtest2.png)
 
-    --opengl-shader ravu-lite-r3.hook
+    --opengl-shader ravu-lite-r3.hook --vf-add format=fmt=yuv444p16 --cscale=haasnsoft
 ![](pics/ravu-lite-r3.png)
 
 ## Scalers
