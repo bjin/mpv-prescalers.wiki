@@ -18,4 +18,4 @@ gather/ravu-lite-r2.hook | 0.9ms
 gather/ravu-lite-r3.hook | 1.4ms
 gather/ravu-lite-r4.hook | 2.0ms
 compute/ravu-lite-r4.hook | 2.1ms
-superxbr.hook (Unoptimized) | 3.9ms
+superxbr.hook (not optimized) | 3.9ms
