@@ -6,4 +6,4 @@ Welcome to the mpv-prescalers wiki!
 
 Other prescalers for mpv:
 1. FSRCNN: [initial port with generator](https://github.com/haasn/fsrcnn-mpv) by @haasn, incomplete
-2. FSRCNN: [shaders with newly trained weights](https://github.com/igv/FSRCNN-TensorFlow/releases) by @igv
+2. FSRCNN: [shaders with newly trained model weights](https://github.com/igv/FSRCNN-TensorFlow/releases) by @igv
