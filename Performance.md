@@ -1,4 +1,4 @@
-Tests are performed with GTX 960 on Linux, with nvidia 384.69 driver. The sum of all rendering passes used to double luma plane of a full HD video (`1920x1080`in `YUV` format) is used as rendering time below.
+Tests are performed with GTX 960 on Linux, with nvidia 384.69 driver. The sum of all rendering passes used to double prescaling luma plane of a full HD video (`1920x1080`in `YUV` format) to 4K (`3840x2160`) is used as rendering time below.
 
 ## Results
 
