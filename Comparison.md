@@ -1,9 +1,5 @@
 
-## Disclaimer
-
-Pictures in this page are copyrighted material. The wiki page creator believes
-that use of them for research purpose could be considered as fair use. The
-original copyright holder have all rights reserved.
+Built-in scalers are modified to match offset introduced by RAVU and NNEDI3.
 
 ## Original
 
@@ -14,9 +10,6 @@ original copyright holder have all rights reserved.
 ![](pics/lowres.png)
 
 ## Prescalers
-
-    --opengl-shader superxbr-rgb.hook
-![](pics/superxbr.png)
 
     --opengl-shader nnedi3-nns32-win8x4-yuv.hook --vf-add format=fmt=yuv444p16
 ![](pics/nnedi3-nns32-win8x4.png)
@@ -36,9 +29,6 @@ original copyright holder have all rights reserved.
     --opengl-shader ravu-r3-rgb-smoothtest2.hook
 ![](pics/ravu-r3-smoothtest2.png)
 
-    --opengl-shader ravu-lite-r3.hook --vf-add format=fmt=yuv444p16 --cscale=haasnsoft
-![](pics/ravu-lite-r3.png)
-
 ## Scalers
 
     --scale=nearest
@@ -55,3 +45,10 @@ original copyright holder have all rights reserved.
 
     --scale=ewa_lanczossharp
 ![ewa_lanczossharp](pics/ewa_lanczossharp.png)
+
+## Disclaimer
+
+Pictures in this page are copyrighted material. The wiki page creator believes
+that use of them for research purpose could be considered as fair use. The
+original copyright holder have all rights reserved.
+
