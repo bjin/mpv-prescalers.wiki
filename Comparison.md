@@ -1,3 +1,4 @@
+*This page is outdated, and won't be updated anymore. There is a [third party evaluation](https://artoriuz.github.io/mpv_upscaling.html) available.*
 
 Built-in scalers are modified to match offset introduced by RAVU and NNEDI3.
 
